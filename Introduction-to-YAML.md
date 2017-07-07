@@ -1,4 +1,4 @@
-Content Attribution:  The vast majority of this wiki page content originates from the[Complete idiot's introduction to yaml](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml)
+Content Attribution:  The vast majority of this wiki page content originates from the [Complete idiot's introduction to yaml](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml)
 
 It’s difficult to escape YAML if you’re doing anything related to many software fields — particularly Kubernetes, or SDN. YAML, which stands for Yet Another Markup Language, or YAML Ain’t Markup Language (depending who you ask) is a human-readable text-based format for specifying configuration-type information.
 
