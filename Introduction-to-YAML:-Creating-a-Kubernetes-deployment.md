@@ -1,4 +1,4 @@
-*Content Attribution*:  The vast majority of this wiki page content originates from the [Introduction to YAML: Creating a Kubernetes deployment](https://www.mirantis.com/blog/introduction-to-yaml-creating-a-kubernetes-deployment/).
+**_Content Attribution_**:  The vast majority of this wiki page content originates from the [Introduction to YAML: Creating a Kubernetes deployment](https://www.mirantis.com/blog/introduction-to-yaml-creating-a-kubernetes-deployment/).
 
 In this article, we’ll look at how YAML works and use it to define first a Kubernetes Pod, and then a Kubernetes Deployment.
 
