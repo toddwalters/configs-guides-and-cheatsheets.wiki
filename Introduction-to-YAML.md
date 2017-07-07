@@ -99,6 +99,3 @@ Guess what, there's also a one-line format for lists! It is [ITEM1, ITEM2, ITEM3
 
     twobytwotable: [ ['a1', 'a2'], ['b1', 'b2'] ]
 
-## Conclusion
-
-Now that you're a more knowledgeable person, I hope you can add new items to a list or keep your key-value pairs aligned without making a scene. Everything you see in the CraftIRC config.yml will be either maps or lists of the types described above. You can freely adjust your config file to your taste by swapping to/from the alternative formats, changing the order of the keys in a map and adding/removing comments.
